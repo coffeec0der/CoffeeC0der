@@ -1,6 +1,6 @@
 Software Development student...
 
-I like modding products with software to squeeze the most out of them, or in some cases: fix them!
+I like modding products with software to squeeze the most out of them!
 
 
 
