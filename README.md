@@ -1,8 +1,8 @@
-- 👋 Hi, I’m @PythonDeployer
-- 👀 I’m interested in modding as much of my cheap gear so it preforms like i paid more for it ⁉️
-- 🌱 I’m currently learning C, ASM, JS (React.JS) and im improving my skills on Python, HTML and CSS.
+Software Development student...
 
-  
+I like modding products with software to squeeze the most out of them, or in some cases: fix them!
+
+
 
 
 <!---
